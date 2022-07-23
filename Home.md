@@ -9,6 +9,6 @@ A lot of inspiration for the creation of this library was BouncyCastle in Java a
 
 ## The ASN.1 of it all
 
-Swift Structure to ASN.1 Map
+[Swift Structure to ASN.1 Map](https://github.com/KevinMiller77/DulocCastle/wiki/Swift-Structure-to-ASN.1-Map)
 
 ## TODO: Add more things to the library so more things can go in the Wiki
